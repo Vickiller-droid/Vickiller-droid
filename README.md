@@ -1,61 +1,86 @@
-<h1 align="center">
-Hi, I'm Victor Daniel
-<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35">
-🙂 </h1>
+<div align="center">
+  <img src="./profile-assets/hero.svg" width="100%" alt="VALABI | Victor Alabi Daniel | Python and AI Engineering" />
+  <br/>
+  <a href="https://victor-portfolio-olive.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/valabi/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:victordanielgamco@gmail.com">Email</a>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=Vickiller-droid&color=orange&style=for-the-badge" alt="Profile views for Vickiller-droid" />
+</div>
 
-<h3 align="center">
-Go Developer • Web Developer in Progress • Always on the Go
-</h3>
+<br/>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=FF8C00&center=true&vCenter=true&width=800&lines=Go+Developer;Web+Developer+in+Progress;Building+What+Hasn't+Existed+Yet;Creating+Software+That+Solves+Real+Problems;Version+1.0+in+Progress" />
-</p>
+## 01 / Engineering profile
 
----
+I am Victor Alabi Daniel, a Python developer pursuing AI engineering from Abuja, Nigeria. My interests span intelligent applications, machine learning, retrieval-augmented generation, large language models, Model Context Protocol, and software development.
 
-## 🚀 About Me
+My goal is to become a respected Python developer through consistent practice and meaningful software projects.
 
-- 🌱 Learning Go and Web Development
-- 💻 Building projects from scratch
-- ⚡ Building What Hasn't Existed Yet
-- 🎯 Focused on building software that solves real problems
+> It all starts with a single line of code.
 
----
+## 02 / Current workspace
 
-<h2 align="center">🛠 Tech Stack</h2>
+<img src="./profile-assets/terminal.svg" width="100%" alt="Current project: Boothy. Python development and AI engineering learning focus." />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,html,css,git,github,vscode" />
-</p>
+### Coding Mode
 
----
+<div align="center">
+  <img width="450" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated coding illustration" />
+</div>
 
-<h2 align="center">📊 GitHub Stats</h2>
+## 03 / Selected work
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vickiller-droid&show_icons=true&bg_color=0d1117&title_color=ff8c00&icon_color=ffa500&text_color=ffffff&border_color=ff8c00" />
+| Project | Purpose | Focus |
+| :--- | :--- | :--- |
+| [Boothy](https://github.com/Vickiller-droid?tab=repositories&q=Boothy) | Travel reminder application | Current project |
+| [VicFunGo](https://github.com/Vickiller-droid?tab=repositories&q=VicFunGo) | Habit tracker | Application development |
+| [Go programming projects](https://github.com/Vickiller-droid?tab=repositories&language=go) | Programming practice | Go fundamentals |
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vickiller-droid&layout=compact&bg_color=0d1117&title_color=ff8c00&text_color=ffffff&border_color=ff8c00" />
-</p>
+## 04 / Engineering interests
 
----
+<img src="./profile-assets/architecture.svg" width="100%" alt="Conceptual RAG learning diagram: question, retrieval, context, language model, response. Not a deployed project." />
 
-<h2 align="center">🔥 GitHub Streak</h2>
+The diagram represents a conceptual retrieval-augmented generation workflow, an area I am studying alongside model integration and software development.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vickiller-droid&background=0d1117&ring=ff8c00&fire=ffa500&currStreakLabel=ff8c00&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff" />
-</p>
+| Area | Focus |
+| :--- | :--- |
+| Python | Programming and application development |
+| AI engineering | Intelligent software systems |
+| RAG and LLMs | Retrieval, context and model integration |
+| Machine learning | Data-driven learning systems |
+| MCP | Model Context Protocol and tool integration |
+| Web and software development | Building practical applications |
+| Go | Programming projects and fundamentals |
 
----
+## 05 / Development activity
 
-<h2 align="center">💻 Coding Mode</h2>
+<div align="center">
+  <a href="https://github.com/Vickiller-droid">
+    <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Vickiller-droid&amp;show_icons=true&amp;hide_border=true&amp;bg_color=171717&amp;title_color=E58A56&amp;text_color=F5F2EE&amp;icon_color=E58A56" />
+    <img width="48%" alt="Repository language breakdown" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vickiller-droid&amp;layout=compact&amp;hide_border=true&amp;bg_color=171717&amp;title_color=E58A56&amp;text_color=F5F2EE" />
+  </a>
+</div>
 
-<p align="center">
-  <img width="450" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-</p>
+### GitHub streak
 
----
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Vickiller-droid&background=0d1117&ring=ff8c00&fire=ffa500&currStreakLabel=ff8c00&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff" alt="GitHub contribution streak for Vickiller-droid" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vickiller-droid&color=orange&style=for-the-badge" />
-</p>
+<!-- After the contribution workflow succeeds, remove the comment markers around the image below.
+<img src="https://raw.githubusercontent.com/Vickiller-droid/Vickiller-droid/output/contribution.svg" width="100%" alt="Animated GitHub contribution graph" />
+-->
+
+[Explore my GitHub activity](https://github.com/Vickiller-droid)
+
+## 06 / Connect
+
+I welcome conversations about Python, AI engineering, software development and learning through building.
+
+**Abuja, F.C.T., Nigeria**
+
+[Portfolio](https://victor-portfolio-olive.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/valabi/) · [Email](mailto:victordanielgamco@gmail.com)
+
+<div align="center">
+  <img src="./profile-assets/footer.svg" width="100%" alt="VALABI — one line at a time" />
+</div>
