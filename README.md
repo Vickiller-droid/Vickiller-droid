@@ -4,11 +4,13 @@ Hi, I'm Victor Daniel
 🙂 </h1>
 
 <h3 align="center">
-Go Developer • Web Developer in Progress • Always on the Go
+Python Developer • Go Programmer
+<br>
+Web Development • Always on the Go
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=FF8C00&center=true&vCenter=true&width=800&lines=Go+Developer;Web+Developer+in+Progress;Building+What+Hasn't+Existed+Yet;Creating+Software+That+Solves+Real+Problems;Version+1.0+in+Progress" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=FF8C00&center=true&vCenter=true&width=800&lines=Python+Developer;Go+Programmer;Web+Developer;Building+Practical+Software+Solutions" />
 </p>
 
 ---
