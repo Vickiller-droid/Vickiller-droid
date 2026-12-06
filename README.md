@@ -17,17 +17,28 @@ Web Development • Always on the Go
 
 ## 🚀 About Me
 
-- 🌱 Learning Go and Web Development
-- 💻 Building projects from scratch
-- ⚡ Building What Hasn't Existed Yet
-- 🎯 Focused on building software that solves real problems
+<table>
+<tr>
+<td valign="top" width="65%">
+
+- 🐍 Focused on Python development, with experience in Go and web technologies.
+- 💻 I enjoy turning everyday problems into practical software solutions.
+- 🚀 Currently building **Boothy**, a trip reminder app designed to help people remember their essentials.
+- 🎯 Interested in backend engineering, software development, and building useful products.
+
+</td>
+<td valign="center" width="35%">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" />
+</td>
+</tr>
+</table>
 
 ---
 
 <h2 align="center">🛠 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,go,html,css,git,github,vscode" />
 </p>
 
 ---
@@ -46,14 +57,6 @@ Web Development • Always on the Go
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Vickiller-droid&background=0d1117&ring=ff8c00&fire=ffa500&currStreakLabel=ff8c00&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff" />
-</p>
-
----
-
-<h2 align="center">💻 Coding Mode</h2>
-
-<p align="center">
-  <img width="450" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 </p>
 
 ---
